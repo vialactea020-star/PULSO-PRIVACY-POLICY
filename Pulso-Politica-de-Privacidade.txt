@@ -1,0 +1,49 @@
+POLÍTICA DE PRIVACIDADE DO PULSO
+Via Lactea Apps
+Atualizada em 1 de dezembro de 2026
+
+1. Projetos e arquivos no aparelho
+
+O Pulso para Android (com.pulso.br), publicado pela Via Lactea Apps, acessa os arquivos que você escolhe, como músicas, imagens, vídeos, fontes e legendas, para abrir, salvar, pré-visualizar e exportar seus projetos. O conteúdo da edição é processado no aparelho e não é enviado à Via Lactea Apps, ao AdMob ou ao Formspree. Seus projetos, preferências e nome de perfil local ficam no armazenamento do app. Os arquivos exportados ficam no local em que foram salvos.
+
+2. Preferências e permissões do Android
+
+O Pulso usa as preferências de idioma, região e tema para adaptar a interface e exibir preços. Se você permitir notificações, o Android pode mostrar o progresso e o resultado da exportação em segundo plano. A Via Lactea Apps não usa um serviço separado de estatísticas ou relatórios de falhas. Os serviços do Google podem tratar os diagnósticos descritos nesta política.
+
+3. Login com Google
+
+Quando o login com Google estiver disponível e você o usar, o Google autentica sua conta. O Pulso usa seu nome e a foto de perfil, ou o endereço dessa foto, para mostrar seu perfil e mantém essas informações no dispositivo. A Via Lactea Apps não recebe sua senha do Google. Você pode desconectar o perfil no app e gerenciar a conexão na sua Conta do Google.
+
+4. Planos e compras no Google Play
+
+O plano Grátis pode exibir anúncios e tem limite mensal de exportações. O plano Premium, mensal ou vitalício, remove os anúncios e libera exportações ilimitadas. O Pulso registra no aparelho a situação do plano e a contagem mensal de exportações do plano Grátis. Quando os planos pagos estiverem disponíveis, o Google Play processará o pagamento. O Pulso consulta dados como o produto, o status e o token da compra para confirmar ou restaurar o Premium. O app não recebe os dados completos do cartão. A região configurada no sistema ajuda a exibir preços. O valor final é exibido no Google Play.
+
+5. Anúncios e escolhas de privacidade
+
+No plano Grátis, anúncios do Google AdMob podem aparecer ao abrir o app e ao iniciar uma exportação. Quando o serviço de publicidade está ativo, o Google pode coletar e compartilhar o endereço IP, que pode indicar a localização aproximada, identificadores do dispositivo ou da conta, como o ID de publicidade quando permitido, interações com o app e dados de desempenho ou falhas. Esses dados ajudam a exibir e medir anúncios, analisar o desempenho e prevenir fraudes. O Google UMP gerencia as escolhas de privacidade dos anúncios quando aplicável. Se a opção estiver disponível, você pode rever essas escolhas em Perfil → Configurações → Privacidade dos anúncios.
+
+6. Feedback e suporte
+
+Se você usar o formulário de feedback, o texto que você digitar será enviado ao Formspree, que entrega a mensagem por e-mail à Via Lactea Apps. O Pulso não anexa automaticamente nome, e-mail, conta Google, projetos ou arquivos. O Formspree pode receber informações técnicas, como o endereço IP. Se você nos escrever por e-mail, usamos seu endereço e o conteúdo da mensagem para responder e tratar do seu pedido. Evite incluir senhas, dados de pagamento ou informações sensíveis.
+
+7. Compartilhamento, segurança e retenção
+
+O Google fornece login, compras e anúncios. O Formspree recebe o feedback e o encaminha ao nosso e-mail. Esses serviços podem tratar dados em outros países. As conexões usadas para enviar feedback e consultar esses serviços são protegidas em trânsito. O app guarda os dados locais enquanto forem necessários às suas funções ou até que você os apague. Mantemos mensagens de suporte pelo tempo necessário para atender e acompanhar o pedido. Alguns dados podem ser mantidos pelo tempo exigido por lei ou para resolver disputas. Google e Formspree aplicam suas próprias regras de retenção aos dados sob sua responsabilidade.
+
+8. Idade e privacidade
+
+O Pulso é destinado a pessoas a partir de 13 anos. Pais ou responsáveis podem entrar em contato para solicitar informações, correção ou exclusão de dados de um menor. Se soubermos que recebemos dados de uma criança menor de 13 anos sem a autorização exigida, tomaremos as medidas cabíveis para excluí-los.
+
+9. Seus direitos e exclusão de dados
+
+Você pode excluir projetos na aba Projetos, apagar os dados locais nas configurações do Android e remover arquivos exportados onde foram salvos. Use o e-mail deste documento para pedir acesso, correção ou exclusão dos dados que a Via Lactea Apps mantém. Conforme a legislação aplicável, você também pode pedir informações sobre compartilhamento, retirar consentimento e exercer outros direitos de privacidade. Podemos pedir as informações mínimas para identificar seu pedido. As assinaturas e os registros de compra são gerenciados no Google Play. Apagar projetos ou limpar os dados do app não cancela uma assinatura.
+
+Políticas dos serviços
+
+Google — https://policies.google.com/privacy
+Formspree — https://formspree.io/legal/privacy-policy/
+
+Contato
+
+Via Lactea Apps
+vialactea020@gmail.com
